@@ -1,3 +1,10 @@
+> [!NOTE]
+> **Historical Project — No Longer Maintained (Archiving)**
+>
+> **WebIntents** is a historical project (2011–2012) implementing an early client-side service discovery and lightweight RPC shim/framework for web apps (`<intent>` and `navigator.startActivity`). It is no longer actively maintained and is being archived for historical reference only.
+
+---
+
 Web Intents
 ===========
 
